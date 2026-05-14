@@ -1,0 +1,69 @@
+/*
+Widgets css
+**/
+
+/* Main Widget Card */
+.book-cardd-widget {
+    margin: 0 !important;
+    padding: 2px 0 !important;
+    border-bottom: 1px solid #eee;
+}
+
+/* Link */
+.book-cardd-widget a {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    text-decoration: none;
+    color: inherit;
+    margin: 0;
+    padding: 0;
+}
+
+/* Small Image */
+.book-entryy-image {
+    margin: 0;
+    padding: 0;
+    flex-shrink: 0;
+}
+
+.book-entryy-image img {
+    width: 42px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 2px;
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+/* Content */
+.book-entryy-content {
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1.1;
+}
+
+/* Title */
+.book-entryy-title {
+    font-size: 12px;
+    line-height: 1.2;
+    margin: 0 0 1px !important;
+    padding: 0 !important;
+    font-weight: 600;
+}
+
+
+/* Remove extra spacing from all inner tags */
+.book-entryy-content * {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+
+
+
+
+

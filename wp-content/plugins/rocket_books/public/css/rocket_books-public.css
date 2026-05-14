@@ -1,0 +1,138 @@
+body {
+	background: rgb(186, 222, 236) !important;
+}
+
+/* =========================
+   GRID WRAPPER
+========================= */
+
+.books-grid {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+	padding: 20px;
+	box-sizing: border-box;
+}
+
+/* =========================
+   BOOK CARD
+========================= */
+
+.book-card {
+/*	background: #b86969; */
+	border: 1px solid #ddd;
+	padding: 15px;
+	box-sizing: border-box;
+	border-radius: 8px;
+	transition: all 0.3s ease;
+}
+
+.book-card:hover {
+	transform: translateY(-5px);
+	box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* LINK */
+
+.book-card a {
+	text-decoration: none;
+	color: inherit;
+	display: block;
+}
+
+/* IMAGE */
+
+.book-image {
+	margin-bottom: 15px;
+}
+
+.book-image img {
+	width: 100%;
+	height: auto;
+	display: block;
+	border-radius: 6px;
+}
+
+/* TITLE */
+
+.book-title {
+	font-size: 22px;
+	font-weight: 600;
+	margin: 0 0 15px;
+	line-height: 1.4;
+}
+
+/* CONTENT */
+
+.book-entry-content {
+	margin-top: 10px;
+}
+
+/* FOOTER */
+
+.book-entry-footer {
+	margin-top: 15px;
+	font-size: 14px;
+}
+
+/* =========================
+   COLUMN SYSTEM
+========================= */
+
+/* 2 COLUMNS */
+
+.column-two .book-card {
+	flex: 0 0 calc(50% - 20px);
+	max-width: calc(50% - 20px);
+}
+
+/* 3 COLUMNS */
+
+.column-three .book-card {
+	flex: 0 0 calc(33.33% - 20px);
+	max-width: calc(33.33% - 20px);
+}
+
+/* 4 COLUMNS */
+
+.column-four .book-card {
+	flex: 0 0 calc(25% - 20px);
+	max-width: calc(25% - 20px);
+}
+
+/* 5 COLUMNS */
+
+.column-five .book-card {
+	flex: 0 0 calc(20% - 20px);
+	max-width: calc(20% - 20px);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+/* TABLET */
+
+@media (max-width: 992px) {
+
+	.column-two .book-card,
+	.column-three .book-card,
+	.column-four .book-card,
+	.column-five .book-card {
+		flex: 0 0 calc(50% - 20px);
+		max-width: calc(50% - 20px);
+	}
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+	.column-two .book-card,
+	.column-three .book-card,
+	.column-four .book-card,
+	.column-five .book-card {
+		flex: 0 0 100%;
+		max-width: 100%;
+	}
+}
